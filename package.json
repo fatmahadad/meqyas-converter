@@ -1,0 +1,11 @@
+{
+  "name": "meqyas-converter",
+  "version": "1.0.0",
+  "description": "A desktop unit converter for length, weight, area, time and temperature.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
