@@ -1,5 +1,7 @@
 # Meqyas — مقياس
 
+![meqyas-converter screenshot](screenshot.png)
+
 A desktop unit converter for length, weight, area, time and temperature, with Egyptian units beside the usual ones.
 
 - **Tech:** HTML, CSS, JavaScript, Electron
